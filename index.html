@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hola's Pink Escape</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="opening" class="scene scene--active">
+    <div class="fade-screen"></div>
+    <div class="opening-card">
+      <div class="opening-text" id="openingText"></div>
+      <button id="enterButton" class="ghost-button">Enter if you're brave 🔪</button>
+    </div>
+    <div class="petal-layer"></div>
+  </div>
+
+  <main id="content" class="hidden">
+    <section id="garden" class="scene">
+      <div class="help-banner">Click anywhere for a surprise. Hola is watching.</div>
+      <div class="assistant-card">
+        <div class="assistant-avatar">🌸</div>
+        <div>
+          <h2>Hi Hola!</h2>
+          <p>Today I have three jobs.</p>
+          <ul>
+            <li>✅ Annoy you.</li>
+            <li>✅ Make you laugh.</li>
+            <li>✅ Expose secrets.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="random-phrase" id="randomPhrase"></div>
+      <button id="chapter2Btn" class="big-button">Go to Chapter 2</button>
+      <div class="flower-field" id="flowerField"></div>
+    </section>
+
+    <section id="annoyingButton" class="scene hidden">
+      <h1>DO NOT PRESS.</h1>
+      <button id="runawayButton" class="runaway-button">DO NOT PRESS.</button>
+      <div class="message-box" id="buttonMessage">Press the button if you want to prove me wrong.</div>
+      <button id="chapter3Btn" class="big-button hidden">Proceed to Mystery Files</button>
+    </section>
+
+    <section id="mysteryFiles" class="scene hidden">
+      <h1>Secret Vault Explorer</h1>
+      <div class="folder-grid">
+        <button class="folder" data-file="friend">📁 Friend Secrets</button>
+        <button class="folder" data-file="hidden">📁 Hidden Memory</button>
+        <button class="folder" data-file="top">📁 Top Secret</button>
+        <button class="folder" data-file="classified">📁 Classified</button>
+      </div>
+      <div class="file-output" id="fileOutput">Everything is locked. Nothing is safe.</div>
+      <button id="vaultBtn" class="big-button">Open the Secret Vault</button>
+    </section>
+
+    <section id="secretVault" class="scene hidden">
+      <h1>Secret Vault</h1>
+      <p>One secret has been hidden for years.</p>
+      <button id="revealSecretBtn" class="big-button">Reveal Secret</button>
+      <div class="countdown" id="vaultCountdown"></div>
+      <div class="secret-reveal" id="secretReveal"></div>
+      <button id="miniGamesBtn" class="big-button hidden">Play Mini Games</button>
+    </section>
+
+    <section id="miniGames" class="scene hidden">
+      <h1>Mini Games</h1>
+      <div class="game-grid">
+        <div class="game-card" id="gameFlowers">
+          <h2>🍓 Catch the Flowers</h2>
+          <div class="mini-game-stage" id="flowerGameStage">
+            <div class="flower-score">Score: <span id="flowerScore">0</span></div>
+          </div>
+          <button id="startFlowerGame" class="small-button">Start</button>
+        </div>
+
+        <div class="game-card" id="gameKnives">
+          <h2>🔪 Knife Dodge</h2>
+          <div class="mini-game-stage" id="knifeGameStage">
+            <div class="knife-score">Survived: <span id="knifeScore">0</span></div>
+          </div>
+          <button id="startKnifeGame" class="small-button">Start</button>
+        </div>
+
+        <div class="game-card" id="gameBolbona">
+          <h2>😂 Bolbona Counter</h2>
+          <div class="bolbona-display" id="bolbonaDisplay">Bolbona</div>
+          <button id="bolbonaButton" class="small-button">Click</button>
+        </div>
+
+        <div class="game-card" id="gameLoader">
+          <h2>😭 Fake Loading</h2>
+          <div class="loader-bar"><div id="loaderFill"></div></div>
+          <div class="loader-text" id="loaderText">Ready?</div>
+          <button id="startLoader" class="small-button">Start</button>
+        </div>
+      </div>
+      <button id="personalityBtn" class="big-button">Show Personality Meter</button>
+    </section>
+
+    <section id="personalityMeter" class="scene hidden">
+      <h1>Personality Meter</h1>
+      <div class="survey-card">
+        <label>Tea or Coffee?</label>
+        <button class="survey-btn">Tea</button>
+        <button class="survey-btn">Coffee</button>
+      </div>
+      <div class="survey-card">
+        <label>Sleep or Netflix?</label>
+        <button class="survey-btn">Sleep</button>
+        <button class="survey-btn">Netflix</button>
+      </div>
+      <div class="survey-card">
+        <label>Knife 🔪 or Knife 🔪</label>
+        <button class="survey-btn">Left Knife</button>
+        <button class="survey-btn">Right Knife</button>
+      </div>
+      <div class="survey-result" id="surveyResult"></div>
+      <button id="timelineBtn" class="big-button hidden">Go to Timeline</button>
+    </section>
+
+    <section id="timeline" class="scene hidden">
+      <h1>Friendship Timeline</h1>
+      <div class="timeline-list">
+        <div><span>2022</span> ⭐ The year of exams, secrets, and jokes.</div>
+        <div><span>2023</span> 🌸 More flowers were destroyed than studied.</div>
+        <div><span>2024</span> 🔪 Knife choices still unresolved.</div>
+      </div>
+      <button id="finalDoorBtn" class="big-button">Open the Hidden Ending</button>
+    </section>
+
+    <section id="hiddenEnding" class="scene hidden">
+      <h1>Before you leave...</h1>
+      <div class="typing-text" id="endingText"></div>
+      <div class="final-note hidden" id="finalNote">
+        <p>Congratulations.</p>
+        <p>You worked really hard.</p>
+        <p>Someone is really proud of you.</p>
+        <p>Your hater...</p>
+        <p><strong>Zarif ❤️</strong></p>
+        <p>Thanks for playing.</p>
+        <p>Now go touch some grass.</p>
+        <p>Or don't.</p>
+        <p>Bolbona. 🔪</p>
+      </div>
+      <div class="crush-card hidden" id="crushCard">
+        <div class="crush-title">K Drama is the best of all ❤️</div>
+        <div class="crush-text">Love Lisa.</div>
+      </div>
+    </section>
+  </main>
+
+  <div id="secretOverlay" class="overlay hidden"></div>
+  <div id="jumpscareOverlay" class="jumpscare hidden">
+    <div class="jumpscare-title">Howla the Witch and her cursed cats have arrived!</div>
+    <div class="jumpscare-subtitle">If your pictures are placed as jumpscare-cat.png and jumpscare-witch.png, they will show here.</div>
+    <img id="jumpscareImg1" class="jumpscare-img" src="jumpscare-cat.png" alt="Scary Cat" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 800 800\'%3E%3Crect width=\'800\' height=\'800\' fill=\'%23000\'/%3E%3Cpath d=\'M190 250 Q250 120 360 180 Q470 120 530 250 Q620 320 640 450 Q450 500 400 520 Q350 500 160 450 Q180 320 190 250 Z\' fill=\'%23ffdd55\'/%3E%3Ccircle cx=\'310\' cy=\'320\' r=\'50\' fill=\'%23000\'/%3E%3Ccircle cx=\'420\' cy=\'320\' r=\'50\' fill=\'%23000\'/%3E%3Cpath d=\'M250 390 Q310 460 440 390\' stroke=\'%23000\' stroke-width=\'30\' fill=\'none\' stroke-linecap=\'round\'/%3E%3Cpath d=\'M200 220 Q240 90 400 100 Q560 90 600 220 Q620 280 530 320 Q470 350 400 360 Q330 350 270 320 Q180 280 200 220 Z\' fill=\'%23000\'/%3E%3C/svg%3E';" />
+    <img id="jumpscareImg2" class="jumpscare-img" src="jumpscare-witch.png" alt="Howla the Witch" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 800 800\'%3E%3Crect width=\'800\' height=\'800\' fill=\'%23000\'/%3E%3Cpath d=\'M430 160 L500 80 L610 110 L560 220 Z\' fill=\'%23a12bce\'/%3E%3Cpath d=\'M290 160 L220 80 L110 110 L160 220 Z\' fill=\'%23a12bce\'/%3E%3Cpath d=\'M200 700 Q260 420 400 320 Q540 420 600 700 Z\' fill=\'%23000\'/%3E%3Cpath d=\'M400 320 Q420 250 500 250 Q560 250 590 320 Q520 300 400 320 Z\' fill=\'%23d5a1ff\'/%3E%3Cpath d=\'M340 450 Q380 520 420 450\' fill=\'%23fff\'/%3E%3Cpath d=\'M380 250 Q400 200 420 250 L420 290 Q400 320 380 290 Z\' fill=\'%23fff\'/%3E%3C/svg%3E';" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
